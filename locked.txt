@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+5a6c56f027b4c0d0a2d0537942045c3f3a545671b17a91e960fa1320977108ef  Theorems/FrankovaHelly/A.lean
+df598b0c9b7c9cc99888e0b7529e90dfd5eb6d72e0d733804be9553511993b01  Theorems/FrankovaHelly/B.lean
+33e7ad63537101bdff43dd7fbb3d5e2ca5abfd3487a5a4f912c860eea36fdb57  Theorems/FrankovaHelly/Equiv.lean
