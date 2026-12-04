@@ -2,3 +2,4 @@
 import Theorems.FrankovaHelly.A
 import Theorems.FrankovaHelly.B
 import Theorems.FrankovaHelly.Equiv
+import Theorems.FrankovaHelly.Proof
