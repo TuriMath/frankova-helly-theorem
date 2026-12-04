@@ -1,0 +1,14 @@
+{
+  "slug": "FrankovaHelly",
+  "issue": "TuriMath/frankova-helly-theorem#1",
+  "tier": 3,
+  "source": "Fraňková, Regulated functions, Math. Bohem. 116 (1991), Thm 2.14; Wikipedia 'Fraňková–Helly selection theorem'",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["IsCompact.tendsto_subseq", "isCompact_univ_pi", "InnerProductSpace.toDual", "cauchy_map_iff_exists_tendsto", "exists_rat_btwn", "Set.MapsTo.countable_of_injOn", "TopologicalSpace.exists_dense_seq", "ENNReal.iSup_add", "Fin.snoc"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved from scratch (no Helly selection in Mathlib). Two compactness passes over a countable product of intervals (rational points, dense functionals, variation values), a jump-set argument off a countable set, Riesz for weak limits, regularity of the limit from weak lower semicontinuity and monotone variation limits. Regularity of the f n is not needed, only the approximation hypothesis."
+}
